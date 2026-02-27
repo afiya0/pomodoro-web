@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: "Poppins", sans-serif; */
+}
+@font-face {
+  font-family: "hen";
+  src: url(src/Ringift.ttf);
+}
+@font-face {
+  font-family: "baguka";
+  src: url(src/font.otf);
+}
+@font-face {
+  font-family: "num";
+  src: url(src/Saking.ttf);
+}
+
+body {
+  position: relative;
+  height: 100vh;
+  background: url(src/l.jpg) no-repeat center fixed;
+  background-size: cover;
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  min-width: 300px;
+  min-height: 200px;
+  padding: 30px;
+  border-radius: 10px;
+  backdrop-filter: blur(5px);
+  background: rgba(255, 255, 255, 0.096);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.61);
+  text-align: center;
+  /* color: white; */
+}
+
+.container h1 {
+  font-size: clamp(24px, 5vw, 44px);
+  font-weight: 600;
+  color: #ebebeb;
+  font-family: "baguka";
+  margin-bottom: 10px;
+}
+
+.edit {
+  border-radius: 5px;
+  padding: 4px;
+
+  font-size: clamp(14px, 3vw, 20px);
+  font-family: "hen";
+  /* color:#000000b9; */
+  font-weight: 500;
+}
+.edit input {
+  background: none;
+  text-align: center;
+  margin-left: 10px;
+  color: #ffffff;
+  cursor: pointer;
+  border: none;
+  border-bottom: 3px solid #6b32ca;
+  
+  transition: all 0.3s ease;
+}
+.edit input:focus {
+  outline: none;
+  border-bottom: 3px solid #6b32ca;
+}
+.edit i {
+  margin-left: 0px;
+  color:#ebebeb;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btns {
+  margin-top: 10px;
+}
+
+.btns button {
+  margin: 2px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  font-family: "hen";
+  color: #ebebeb;
+  transition: all 0.3s ease;
+  background-color: #6b32ca;
+}
+
+.timer {
+  font-size: clamp(40px, 10vw, 100px);
+  font-family: "saking";
+  margin: 20px 0;
+  color: #ebebeb;
+  /* letter-spacing: 3px; */
+}
+
+.controls a {
+  margin: 0 15px;
+  font-size: 22px;
+  color: #ebebeb;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.controls a:hover {
+  color: #6b32ca;
+  transform: scale(1.2);
+}
+.bg-customize {
+  z-index: 100;
+  position: absolute;
+  top: 90%;
+  left: 90%;
+  color: #ebebeb;
+}
+.bg-customize a {
+  margin: 0 15px;
+  font-size: 22px;
+  color: #ebebeb;
+  text-decoration: none;
+  transition: 0.3s;
+}
